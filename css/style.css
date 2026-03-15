@@ -1,0 +1,264 @@
+/* ! style of everything */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.card {
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* ! first div style start */
+
+.first_line {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: repeat(2, 150px);
+    gap: 15px;
+    padding: 20px;
+}
+.card1 {
+    grid-row: 1/3;
+    background-image: url(http://cdn.ebaumsworld.com/mediaFiles/picture/2452130/85386506.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card2 {
+   grid-row: 1/2;
+   height: 130px;
+   background-image: url(https://tse3.mm.bing.net/th/id/OIP.zY8ZFMpqLxJDJwZT6XtVrwHaFj?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card3 {
+  position: relative;
+  top: -25px;
+  grid-row: 2/2;
+  height: 130px;
+   background-image: url(https://tse3.mm.bing.net/th/id/OIP.6HbS66SFOfYHWNRX79YSpAHaE8?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card4 {
+  position: relative;
+  top: -70px;
+ grid-row: 2/2;
+ height: 80px;
+  background-image: url(https://images.pexels.com/photos/18796621/pexels-photo-18796621.jpeg?cs=srgb&dl=pexels-finn-semmer-767004729-18796621.jpg&fm=jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card5 {
+  grid-row: 1/2;
+  height: 80px;
+   background-image: url(https://img.freepik.com/premium-photo/photo-random-nature-hd-wallpaper-8k4k_915071-90836.jpg?w=2000);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card6 {
+    position: relative;
+    top: -140px;
+   grid-row: 3/3;
+   grid-column: 3/4;
+   height: 80px;
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.eKC_EWpiDBiwT-jEQECitAHaFg?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ! first div style end */
+
+/* ! second div style start */
+.second_line {
+    display: grid;
+    grid-template-columns: repeat(4, 510px 400px 50%);
+    grid-template-rows: 200px 200px;
+    gap: 15px;
+    padding: 20px;
+    position: relative;
+    top: -120px;
+}
+.card7 {
+     background-image: url(https://tse4.mm.bing.net/th/id/OIP.YhRgUR2igjoHxwAeLv0_sAHaEK?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card8 {
+    grid-row: 2/3;
+     background-image: url(https://image.cnbcfm.com/api/v1/image/107196242-1676618025305-W_Kent_Williamson_.jpg?v=1676635561&w=1920&h=1080);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card9 {
+position: relative;
+top: -110px;
+height: 95px;
+grid-row: 2 / 3;
+ background-image: url(https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card10 {
+    height: 95px;
+     background-image: url(https://images.squarespace-cdn.com/content/v1/5e97bf37b5f38a138db297b3/0ffee469-fd22-4cd1-b191-f299af8f504f/iphone-14-pro-camera.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card11 {
+position: relative;
+top: -215px;
+grid-row: 3 / 3;
+grid-column: 2/3;
+height: 95px;
+ background-image: url(https://images.pexels.com/photos/2693529/pexels-photo-2693529.jpeg?cs=srgb&dl=pexels-aarti-vijay-1207504-2693529.jpg&fm=jpghttps://images.pexels.com/photos/2693529/pexels-photo-2693529.jpeg?cs=srgb&dl=pexels-aarti-vijay-1207504-2693529.jpg&fm=jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card12 {
+    position: relative;
+    top: -45px;
+    height: 400px;
+     background-image: url(https://tse1.mm.bing.net/th/id/OIP.W6Z_llXoCZX_9W8IFnxF4wHaEK?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card13 {
+position: relative;
+top: -220px;
+ grid-row: 4 / 5;
+grid-column: 2/3;
+height: 95px;
+ background-image: url(https://images.pexels.com/photos/28843909/pexels-photo-28843909.jpeg?cs=srgb&dl=pexels-asadphoto-28843909.jpg&fm=jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* ! second div style end */
+
+/* ! third div style start */
+
+.third_line {
+    display: grid;
+    grid-template-columns: 2fr 1fr 300px;
+    grid-template-rows: 200px 200px;
+    gap: 15px;
+    padding: 20px;
+    position: relative;
+    top: -365px; 
+}
+.card14 {
+    grid-row: 1/3;
+     background-image: url(https://cdn.pixabay.com/photo/2024/03/22/15/32/bmw-8649909_1280.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card16 {
+    position: relative;
+    top: -60px;
+    height: 125px;
+     background-image: url(https://cdn.pixabay.com/photo/2021/07/21/18/32/car-6483720_1280.jpg  );
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card18 {
+    position: relative;
+    top: -135px;
+    height: 160px;
+     background-image: url(https://tse4.mm.bing.net/th/id/OIP.MczCD9I7V-tcXuFL0aM4tAHaEK?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card15 {
+ position: relative;
+ top: -60px;
+ height: 230px;
+  background-image: url(https://tse3.mm.bing.net/th/id/OIP.3ybll6iE9QR9bh3E7HU1PAHaEK?pid=Api&h=220&P=0v);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card17 {
+ position: relative;
+ top: -30px;
+ height: 230px;
+  background-image: url(https://wallpapers.com/images/hd/4k-bmw-4-series-x44p1lte1sjdpod1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card19 {
+    position: relative;
+    top: -175px;
+    grid-column: 3/3;
+    height: 160px;
+     background-image: url(https://tse4.mm.bing.net/th/id/OIP.cqz2a3c-AOozHe0qVC-RVQHaEK?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card20 {
+     background-image: url(https://tse1.mm.bing.net/th/id/OIP.k6fQE3ITsNCSIK4P7m7ZOAHaEK?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* ! third div style end*/
+
+/* ! fout div style start */
+
+.fourth_line {
+    display: grid;
+    grid-template-columns: 1000px 200px;
+    grid-template-rows: 200px 200px 200px;
+    grid-template-areas: 
+    "box1 box1 box2"
+    "box1 box1 box3 "
+    "box1 box1 box4"
+    ;
+    gap: 15px;
+    padding: 20px;
+    position: relative;
+    top: -560px;
+}
+.card21 {
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.6pMD1mW4U7XfIWUeqxGumgHaEK?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card22 {
+background-image: url(https://tse1.mm.bing.net/th/id/OIP.hztvk8LAdKKWOr1EL7fquQHaE8?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card23 {
+background-image: url(https://tse2.mm.bing.net/th/id/OIP.9sCuYuX1lKqwSoieEFdy_gHaEK?pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* ! fout div style end */
